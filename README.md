@@ -1,9 +1,5 @@
 # PIX Transaction Screening | Triagem de Transações PIX
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Fraud Analytics](https://img.shields.io/badge/Fraud%20Analytics-DC2626?style=for-the-badge)
-![PIX](https://img.shields.io/badge/PIX-32BCAD?style=for-the-badge)
-
 **EN:** Educational Python exercise for screening fictional PIX transactions above a configurable amount threshold.
 
 ---
@@ -30,6 +26,10 @@ Na versão atual, `limite = 22000`. Valores iguais ao limite não são seleciona
 - Contagem de transações para análise.
 - Percentual selecionado em relação a **todas as transações da lista**, incluindo outros meios de pagamento.
 - Mensagem quando nenhuma transação atende ao filtro.
+
+## Tech Stack | Tecnologias e frameworks
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ## Como executar
 
