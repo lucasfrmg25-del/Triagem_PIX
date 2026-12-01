@@ -1,7 +1,12 @@
+# PIX Transaction Screening | Triagem de Transações PIX
 
-# Triagem_PIX
-Uma simples abordagem análitca de transações que utilizam PIX
-# Triagem de Transações PIX por Valor
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Fraud Analytics](https://img.shields.io/badge/Fraud%20Analytics-DC2626?style=for-the-badge)
+![PIX](https://img.shields.io/badge/PIX-32BCAD?style=for-the-badge)
+
+**EN:** Educational Python exercise for screening fictional PIX transactions above a configurable amount threshold.
+
+---
 
 Projeto de estudo em Python que seleciona transações PIX acima de um limite configurável e apresenta um resumo para análise. Utiliza uma base fictícia com cinco transações, sem bibliotecas externas.
 
@@ -28,7 +33,7 @@ Na versão atual, `limite = 22000`. Valores iguais ao limite não são seleciona
 
 ## Como executar
 
-Com Python 3 instalado, coloque `triagem_pix.py` em uma pasta e execute no terminal dessa pasta:
+O repositório documenta o exercício, mas ainda não contém o arquivo `triagem_pix.py`. Quando o script estiver disponível, execute no terminal da pasta:
 
 ```bash
 python triagem_pix.py
